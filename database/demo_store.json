@@ -1,0 +1,681 @@
+{
+    "auto_inc": {
+        "user": 8,
+        "pelanggan": 4,
+        "kapster": 3,
+        "layanan": 7,
+        "jadwal_kapster": 12,
+        "skema_diskon": 4,
+        "membership": 3,
+        "reservasi": 8,
+        "transaksi": 8,
+        "detail_transaksi": 8,
+        "notifikasi": 8
+    },
+    "tables": {
+        "user": [
+            {
+                "id_user": 1,
+                "nama": "Siti Maida",
+                "email": "admin@ratnawedding.id",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "081250001001",
+                "alamat": "Desa Kandangan Baru, Panyipatan, Tanah Laut",
+                "role": "admin",
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_user": 2,
+                "nama": "Hj. Ratna Dewi",
+                "email": "owner@ratnawedding.id",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "081250001002",
+                "alamat": "Desa Kandangan Baru, Panyipatan, Tanah Laut",
+                "role": "owner",
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_user": 3,
+                "nama": "Alya Rahma",
+                "email": "alya@ratnawedding.id",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "081250001003",
+                "alamat": "Jl. Ahmad Yani, Pelaihari, Tanah Laut",
+                "role": "kapster",
+                "status": "aktif",
+                "created_at": "2026-11-03 09:00:00"
+            },
+            {
+                "id_user": 4,
+                "nama": "Nisa Kartika",
+                "email": "nisa@ratnawedding.id",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "081250001004",
+                "alamat": "Kec. Panyipatan, Tanah Laut",
+                "role": "kapster",
+                "status": "aktif",
+                "created_at": "2026-11-08 09:00:00"
+            },
+            {
+                "id_user": 5,
+                "nama": "Dinda Permata",
+                "email": "dinda@mail.com",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "085248002001",
+                "alamat": "Desa Batu Tungku, Panyipatan",
+                "role": "pelanggan",
+                "status": "aktif",
+                "created_at": "2026-11-13 10:15:00"
+            },
+            {
+                "id_user": 6,
+                "nama": "Putri Amelia",
+                "email": "putri@mail.com",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "085248002002",
+                "alamat": "Desa Tanjung Dewa, Panyipatan",
+                "role": "pelanggan",
+                "status": "aktif",
+                "created_at": "2026-11-18 11:30:00"
+            },
+            {
+                "id_user": 7,
+                "nama": "Rina Wulandari",
+                "email": "rina@mail.com",
+                "password": "$2y$12$o3FgBsbrETTD\/8P8E\/.enuMNBrEaWdeYFI1WDtmluNzuMOxTP.v8G",
+                "no_telepon": "085248002003",
+                "alamat": "Pelaihari, Tanah Laut",
+                "role": "pelanggan",
+                "status": "aktif",
+                "created_at": "2026-12-08 14:20:00"
+            }
+        ],
+        "pelanggan": [
+            {
+                "id_pelanggan": 1,
+                "id_user": 5,
+                "nama": "Dinda Permata",
+                "no_telepon": "085248002001",
+                "alamat": "Desa Batu Tungku, Panyipatan",
+                "created_at": "2026-11-13 10:15:00"
+            },
+            {
+                "id_pelanggan": 2,
+                "id_user": 6,
+                "nama": "Putri Amelia",
+                "no_telepon": "085248002002",
+                "alamat": "Desa Tanjung Dewa, Panyipatan",
+                "created_at": "2026-11-18 11:30:00"
+            },
+            {
+                "id_pelanggan": 3,
+                "id_user": 7,
+                "nama": "Rina Wulandari",
+                "no_telepon": "085248002003",
+                "alamat": "Pelaihari, Tanah Laut",
+                "created_at": "2026-12-08 14:20:00"
+            }
+        ],
+        "kapster": [
+            {
+                "id_kapster": 1,
+                "id_user": 3,
+                "nama": "Alya Rahma",
+                "no_telepon": "081250001003",
+                "alamat": "Jl. Ahmad Yani, Pelaihari, Tanah Laut",
+                "spesialisasi": "Rias Pengantin Adat & Modern",
+                "status": "aktif",
+                "created_at": "2026-11-03 09:00:00"
+            },
+            {
+                "id_kapster": 2,
+                "id_user": 4,
+                "nama": "Nisa Kartika",
+                "no_telepon": "081250001004",
+                "alamat": "Kec. Panyipatan, Tanah Laut",
+                "spesialisasi": "Makeup Flawless, Hijab Styling & Wisuda",
+                "status": "aktif",
+                "created_at": "2026-11-08 09:00:00"
+            }
+        ],
+        "layanan": [
+            {
+                "id_layanan": 1,
+                "nama_layanan": "Paket Rias Pengantin Akad",
+                "kategori": "Rias Pengantin",
+                "deskripsi": "Rias pengantin flawless untuk akad nikah lengkap dengan hijab styling\/sanggul modern, softlens, dan touch-up ringan.",
+                "durasi": "150 Menit",
+                "harga": 1800000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_layanan": 2,
+                "nama_layanan": "Paket Rias Pengantin Resepsi VIP",
+                "kategori": "Rias Pengantin",
+                "deskripsi": "Rias pengantin lengkap akad & resepsi, 2 pasang busana pengantin premium, melati segar, serta pendampingan penuh.",
+                "durasi": "300 Menit",
+                "harga": 4500000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_layanan": 3,
+                "nama_layanan": "Rias Pengantin Adat Banjar",
+                "kategori": "Adat",
+                "deskripsi": "Tata rias dan busana pengantin khas adat Banjar (Bagajah Gamuling \/ Baamar Galung Pancar Matahari) autentik & elegan.",
+                "durasi": "240 Menit",
+                "harga": 3800000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_layanan": 4,
+                "nama_layanan": "Makeup Prewedding Outdoor",
+                "kategori": "Prewedding",
+                "deskripsi": "Makeup tahan lama dengan nuansa natural glowing untuk sesi foto prewedding indoor maupun outdoor.",
+                "durasi": "120 Menit",
+                "harga": 950000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_layanan": 5,
+                "nama_layanan": "Makeup Ibu & Keluarga Pengantin",
+                "kategori": "Keluarga",
+                "deskripsi": "Rias wajah elegan dan penataan hijab\/sanggul rapi untuk ibu pengantin, besan, atau keluarga inti.",
+                "durasi": "90 Menit",
+                "harga": 450000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_layanan": 6,
+                "nama_layanan": "Makeup Wisuda & Pesta",
+                "kategori": "Event",
+                "deskripsi": "Rias wajah segar dan tahan seharian untuk momen wisuda, lamaran, maupun acara formal lainnya.",
+                "durasi": "75 Menit",
+                "harga": 350000,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            }
+        ],
+        "jadwal_kapster": [
+            {
+                "id_jadwal": 1,
+                "id_kapster": 1,
+                "tanggal": "2026-12-28",
+                "jam_mulai": "08:00:00",
+                "jam_selesai": "11:00:00",
+                "status": "terpesan",
+                "created_at": "2026-12-14 08:00:00"
+            },
+            {
+                "id_jadwal": 2,
+                "id_kapster": 2,
+                "tanggal": "2026-12-28",
+                "jam_mulai": "13:00:00",
+                "jam_selesai": "15:00:00",
+                "status": "terpesan",
+                "created_at": "2026-12-14 08:00:00"
+            },
+            {
+                "id_jadwal": 3,
+                "id_kapster": 1,
+                "tanggal": "2026-12-29",
+                "jam_mulai": "07:00:00",
+                "jam_selesai": "12:00:00",
+                "status": "terpesan",
+                "created_at": "2026-12-16 08:00:00"
+            },
+            {
+                "id_jadwal": 4,
+                "id_kapster": 2,
+                "tanggal": "2026-12-29",
+                "jam_mulai": "09:00:00",
+                "jam_selesai": "11:00:00",
+                "status": "tersedia",
+                "created_at": "2026-12-18 08:00:00"
+            },
+            {
+                "id_jadwal": 5,
+                "id_kapster": 1,
+                "tanggal": "2026-12-30",
+                "jam_mulai": "08:00:00",
+                "jam_selesai": "12:00:00",
+                "status": "tersedia",
+                "created_at": "2026-12-18 08:00:00"
+            },
+            {
+                "id_jadwal": 6,
+                "id_kapster": 2,
+                "tanggal": "2026-12-30",
+                "jam_mulai": "13:00:00",
+                "jam_selesai": "16:00:00",
+                "status": "tersedia",
+                "created_at": "2026-12-18 08:00:00"
+            },
+            {
+                "id_jadwal": 7,
+                "id_kapster": 1,
+                "tanggal": "2026-12-31",
+                "jam_mulai": "08:00:00",
+                "jam_selesai": "13:00:00",
+                "status": "terpesan",
+                "created_at": "2026-12-20 08:00:00"
+            },
+            {
+                "id_jadwal": 8,
+                "id_kapster": 2,
+                "tanggal": "2026-12-31",
+                "jam_mulai": "09:00:00",
+                "jam_selesai": "11:30:00",
+                "status": "tersedia",
+                "created_at": "2026-12-20 08:00:00"
+            },
+            {
+                "id_jadwal": 9,
+                "id_kapster": 1,
+                "tanggal": "2027-01-02",
+                "jam_mulai": "08:00:00",
+                "jam_selesai": "12:00:00",
+                "status": "tersedia",
+                "created_at": "2026-12-23 08:00:00"
+            },
+            {
+                "id_jadwal": 10,
+                "id_kapster": 2,
+                "tanggal": "2027-01-02",
+                "jam_mulai": "10:00:00",
+                "jam_selesai": "13:00:00",
+                "status": "tersedia",
+                "created_at": "2026-12-23 08:00:00"
+            },
+            {
+                "id_jadwal": 11,
+                "id_kapster": 1,
+                "tanggal": "2027-01-04",
+                "jam_mulai": "07:30:00",
+                "jam_selesai": "12:30:00",
+                "status": "tersedia",
+                "created_at": "2026-12-25 08:00:00"
+            }
+        ],
+        "skema_diskon": [
+            {
+                "id_skema_diskon": 1,
+                "nama_skema": "Silver Member",
+                "minimal_reservasi": 2,
+                "presentase_diskon": 5,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_skema_diskon": 2,
+                "nama_skema": "Gold Member",
+                "minimal_reservasi": 4,
+                "presentase_diskon": 10,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            },
+            {
+                "id_skema_diskon": 3,
+                "nama_skema": "Platinum Bridal",
+                "minimal_reservasi": 6,
+                "presentase_diskon": 15,
+                "status": "aktif",
+                "created_at": "2026-10-29 08:00:00"
+            }
+        ],
+        "membership": [
+            {
+                "id_membership": 1,
+                "id_pelanggan": 1,
+                "id_skema_diskon": 1,
+                "tanggal_daftar": "2026-11-23",
+                "status": "aktif",
+                "created_at": "2026-11-23 09:00:00"
+            },
+            {
+                "id_membership": 2,
+                "id_pelanggan": 2,
+                "id_skema_diskon": 1,
+                "tanggal_daftar": "2026-12-03",
+                "status": "aktif",
+                "created_at": "2026-12-03 10:00:00"
+            }
+        ],
+        "reservasi": [
+            {
+                "id_reservasi": 1,
+                "id_pelanggan": 1,
+                "id_kapster": 1,
+                "id_layanan": 2,
+                "id_jadwal": null,
+                "tanggal_acara": "2026-11-30",
+                "jam_acara": "07:00:00",
+                "status_reservasi": "selesai",
+                "status_kehadiran": "hadir",
+                "catatan": "Busana akad ivory & resepsi champagne gold.",
+                "google_event_id": "gcal_rw_1001",
+                "google_synced_at": "2026-11-30 06:00:00",
+                "created_at": "2026-11-23 10:00:00"
+            },
+            {
+                "id_reservasi": 2,
+                "id_pelanggan": 1,
+                "id_kapster": 2,
+                "id_layanan": 4,
+                "id_jadwal": null,
+                "tanggal_acara": "2026-12-12",
+                "jam_acara": "14:00:00",
+                "status_reservasi": "selesai",
+                "status_kehadiran": "hadir",
+                "catatan": "Tema outdoor Pantai Takisung, natural glow.",
+                "google_event_id": "gcal_rw_1002",
+                "google_synced_at": "2026-12-12 12:00:00",
+                "created_at": "2026-12-06 15:20:00"
+            },
+            {
+                "id_reservasi": 3,
+                "id_pelanggan": 2,
+                "id_kapster": 1,
+                "id_layanan": 3,
+                "id_jadwal": null,
+                "tanggal_acara": "2026-12-16",
+                "jam_acara": "08:00:00",
+                "status_reservasi": "selesai",
+                "status_kehadiran": "hadir",
+                "catatan": "Adat Banjar Bagajah Gamuling lengkap.",
+                "google_event_id": "gcal_rw_1003",
+                "google_synced_at": "2026-12-16 06:30:00",
+                "created_at": "2026-12-08 09:40:00"
+            },
+            {
+                "id_reservasi": 4,
+                "id_pelanggan": 2,
+                "id_kapster": 2,
+                "id_layanan": 5,
+                "id_jadwal": null,
+                "tanggal_acara": "2026-12-23",
+                "jam_acara": "09:00:00",
+                "status_reservasi": "selesai",
+                "status_kehadiran": "hadir",
+                "catatan": "Makeup ibu pengantin & hijab do rapi.",
+                "google_event_id": "gcal_rw_1004",
+                "google_synced_at": "2026-12-23 07:30:00",
+                "created_at": "2026-12-18 13:10:00"
+            },
+            {
+                "id_reservasi": 5,
+                "id_pelanggan": 3,
+                "id_kapster": 1,
+                "id_layanan": 1,
+                "id_jadwal": 1,
+                "tanggal_acara": "2026-12-28",
+                "jam_acara": "08:00:00",
+                "status_reservasi": "diproses",
+                "status_kehadiran": "hadir",
+                "catatan": "Akad nikah pukul 10.30 WITA di Masjid Kandangan Baru.",
+                "google_event_id": "gcal_rw_1005",
+                "google_synced_at": "2026-12-27 09:00:00",
+                "created_at": "2026-12-21 11:00:00"
+            },
+            {
+                "id_reservasi": 6,
+                "id_pelanggan": 1,
+                "id_kapster": 2,
+                "id_layanan": 6,
+                "id_jadwal": 2,
+                "tanggal_acara": "2026-12-28",
+                "jam_acara": "13:00:00",
+                "status_reservasi": "terkonfirmasi",
+                "status_kehadiran": "belum hadir",
+                "catatan": "Makeup pesta keluarga, soft pink look.",
+                "google_event_id": "gcal_rw_1006",
+                "google_synced_at": "2026-12-27 10:00:00",
+                "created_at": "2026-12-24 16:45:00"
+            },
+            {
+                "id_reservasi": 7,
+                "id_pelanggan": 2,
+                "id_kapster": 1,
+                "id_layanan": 2,
+                "id_jadwal": 3,
+                "tanggal_acara": "2026-12-29",
+                "jam_acara": "07:00:00",
+                "status_reservasi": "terkonfirmasi",
+                "status_kehadiran": "belum hadir",
+                "catatan": "Resepsi gedung Serbaguna Pelaihari.",
+                "google_event_id": "gcal_rw_1007",
+                "google_synced_at": "2026-12-26 14:00:00",
+                "created_at": "2026-12-25 12:15:00"
+            }
+        ],
+        "transaksi": [
+            {
+                "id_transaksi": 1,
+                "id_reservasi": 1,
+                "tanggal_transaksi": "2026-11-30",
+                "total_harga": 4500000,
+                "diskon": 0,
+                "total_bayar": 4500000,
+                "nominal_dp": 1350000,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "demo_bukti_1.svg",
+                "status_pembayaran": "lunas",
+                "created_at": "2026-11-23 10:05:00"
+            },
+            {
+                "id_transaksi": 2,
+                "id_reservasi": 2,
+                "tanggal_transaksi": "2026-12-12",
+                "total_harga": 950000,
+                "diskon": 0,
+                "total_bayar": 950000,
+                "nominal_dp": 285000,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "demo_bukti_2.svg",
+                "status_pembayaran": "lunas",
+                "created_at": "2026-12-06 15:25:00"
+            },
+            {
+                "id_transaksi": 3,
+                "id_reservasi": 3,
+                "tanggal_transaksi": "2026-12-16",
+                "total_harga": 3800000,
+                "diskon": 0,
+                "total_bayar": 3800000,
+                "nominal_dp": 1140000,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "demo_bukti_3.svg",
+                "status_pembayaran": "lunas",
+                "created_at": "2026-12-08 09:45:00"
+            },
+            {
+                "id_transaksi": 4,
+                "id_reservasi": 4,
+                "tanggal_transaksi": "2026-12-23",
+                "total_harga": 450000,
+                "diskon": 0,
+                "total_bayar": 450000,
+                "nominal_dp": 135000,
+                "metode_pembayaran": "Tunai",
+                "bukti_pembayaran": "",
+                "status_pembayaran": "lunas",
+                "created_at": "2026-12-18 13:15:00"
+            },
+            {
+                "id_transaksi": 5,
+                "id_reservasi": 5,
+                "tanggal_transaksi": "2026-12-28",
+                "total_harga": 1800000,
+                "diskon": 0,
+                "total_bayar": 1800000,
+                "nominal_dp": 540000,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "demo_bukti_5.svg",
+                "status_pembayaran": "DP terverifikasi",
+                "created_at": "2026-12-21 11:05:00"
+            },
+            {
+                "id_transaksi": 6,
+                "id_reservasi": 6,
+                "tanggal_transaksi": "2026-12-28",
+                "total_harga": 350000,
+                "diskon": 17500,
+                "total_bayar": 332500,
+                "nominal_dp": 100000,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "demo_bukti_6.svg",
+                "status_pembayaran": "DP terverifikasi",
+                "created_at": "2026-12-24 16:50:00"
+            },
+            {
+                "id_transaksi": 7,
+                "id_reservasi": 7,
+                "tanggal_transaksi": "2026-12-29",
+                "total_harga": 4500000,
+                "diskon": 225000,
+                "total_bayar": 4275000,
+                "nominal_dp": 1282500,
+                "metode_pembayaran": "Transfer Bank BRI",
+                "bukti_pembayaran": "",
+                "status_pembayaran": "belum dibayar",
+                "created_at": "2026-12-25 12:20:00"
+            }
+        ],
+        "detail_transaksi": [
+            {
+                "id_detail_transaksi": 1,
+                "id_transaksi": 1,
+                "id_layanan": 2,
+                "jumlah": 1,
+                "harga_satuan": 4500000,
+                "subtotal": 4500000
+            },
+            {
+                "id_detail_transaksi": 2,
+                "id_transaksi": 2,
+                "id_layanan": 4,
+                "jumlah": 1,
+                "harga_satuan": 950000,
+                "subtotal": 950000
+            },
+            {
+                "id_detail_transaksi": 3,
+                "id_transaksi": 3,
+                "id_layanan": 3,
+                "jumlah": 1,
+                "harga_satuan": 3800000,
+                "subtotal": 3800000
+            },
+            {
+                "id_detail_transaksi": 4,
+                "id_transaksi": 4,
+                "id_layanan": 5,
+                "jumlah": 1,
+                "harga_satuan": 450000,
+                "subtotal": 450000
+            },
+            {
+                "id_detail_transaksi": 5,
+                "id_transaksi": 5,
+                "id_layanan": 1,
+                "jumlah": 1,
+                "harga_satuan": 1800000,
+                "subtotal": 1800000
+            },
+            {
+                "id_detail_transaksi": 6,
+                "id_transaksi": 6,
+                "id_layanan": 6,
+                "jumlah": 1,
+                "harga_satuan": 350000,
+                "subtotal": 350000
+            },
+            {
+                "id_detail_transaksi": 7,
+                "id_transaksi": 7,
+                "id_layanan": 2,
+                "jumlah": 1,
+                "harga_satuan": 4500000,
+                "subtotal": 4500000
+            }
+        ],
+        "notifikasi": [
+            {
+                "id_notifikasi": 1,
+                "id_user": 5,
+                "id_reservasi": 1,
+                "jenis_notifikasi": "konfirmasi reservasi",
+                "pesan": "Halo Dinda Permata, reservasi #1 (Paket Rias Pengantin Resepsi VIP) telah dikonfirmasi & disinkronkan ke Google Calendar.",
+                "waktu_kirim": "2026-11-23 10:06:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-11-23 10:06:00"
+            },
+            {
+                "id_notifikasi": 2,
+                "id_user": 6,
+                "id_reservasi": 3,
+                "jenis_notifikasi": "konfirmasi reservasi",
+                "pesan": "Halo Putri Amelia, reservasi #3 (Rias Pengantin Adat Banjar) telah dikonfirmasi oleh Ratna Wedding.",
+                "waktu_kirim": "2026-12-08 09:46:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-08 09:46:00"
+            },
+            {
+                "id_notifikasi": 3,
+                "id_user": 7,
+                "id_reservasi": 5,
+                "jenis_notifikasi": "pengingat jadwal",
+                "pesan": "Pengingat H-1: Halo Rina Wulandari, jadwal rias Akad Anda besok pukul 08:00 WITA bersama Kapster Alya Rahma.",
+                "waktu_kirim": "2026-12-27 09:00:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-27 09:00:00"
+            },
+            {
+                "id_notifikasi": 4,
+                "id_user": 5,
+                "id_reservasi": 6,
+                "jenis_notifikasi": "pengingat jadwal",
+                "pesan": "Pengingat H-1: Halo Dinda Permata, jadwal Makeup Wisuda & Pesta Anda besok pukul 13:00 WITA bersama Kapster Nisa Kartika.",
+                "waktu_kirim": "2026-12-27 09:01:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-27 09:01:00"
+            },
+            {
+                "id_notifikasi": 5,
+                "id_user": 1,
+                "id_reservasi": 7,
+                "jenis_notifikasi": "reservasi baru",
+                "pesan": "[Admin] Reservasi baru #7 dari Putri Amelia untuk Paket Rias Pengantin Resepsi VIP pada 2026-12-29 07:00 WITA.",
+                "waktu_kirim": "2026-12-25 12:20:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-25 12:20:00"
+            },
+            {
+                "id_notifikasi": 6,
+                "id_user": 3,
+                "id_reservasi": 7,
+                "jenis_notifikasi": "reservasi baru",
+                "pesan": "[Kapster] Jadwal baru #7 ditugaskan ke Alya Rahma pada 2026-12-29 pukul 07:00 WITA.",
+                "waktu_kirim": "2026-12-25 12:20:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-25 12:20:00"
+            },
+            {
+                "id_notifikasi": 7,
+                "id_user": 6,
+                "id_reservasi": 7,
+                "jenis_notifikasi": "konfirmasi reservasi",
+                "pesan": "Halo Putri Amelia, reservasi #7 berhasil dibuat dengan diskon Silver Member (5%). Silakan selesaikan DP 30%.",
+                "waktu_kirim": "2026-12-25 12:21:00",
+                "status_kirim": "terkirim",
+                "created_at": "2026-12-25 12:21:00"
+            }
+        ]
+    }
+}
